@@ -1,0 +1,15 @@
+# 파이썬 캐시 파일 제외
+__pycache__/
+*.pyc
+
+# 주피터 노트북 체크포인트 제외
+.ipynb_checkpoints/
+
+# 분석 결과물 파일(CSV, 이미지) 제외하기
+*.csv
+*.png
+output_*/
+
+# 개발 환경 설정 파일 제외
+.env
+.venv/
